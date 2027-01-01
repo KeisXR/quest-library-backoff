@@ -63,6 +63,11 @@ Full reboot persistence, signed-in sync, the empty Store callback, and operation
 
 On Windows, use JDK 17 (`JAVA_HOME`), Android SDK Platform 34, Build Tools 35.0.0 and an existing Android debug keystore. Run `powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\build.ps1`. The script verifies the compile-only Xposed API 82 dependency, runs JVM tests and checks the signature of `out/QuestLibraryBackoff.apk`. If your signing key differs, uninstall the published build before installing your own.
 
+## License
+
+Quest Library Backoff is available under the [MIT License](LICENSE). Copyright (c) 2027 KeisXR.
+Prism and other third-party projects retain their own licenses.
+
 ## Credits
 
 Thanks to MIXIDtheSilly for [Prism’s investigation](https://github.com/MIXIDtheSilly/Prism/blob/ae6b15429bb977a715cd90337f5a95a5e1a07364/docs/m1-progress.md#L312-L323). Prism’s [OCMS changes and user ID retry fix](https://github.com/MIXIDtheSilly/Prism/blob/ae6b15429bb977a715cd90337f5a95a5e1a07364/tools/compat.py#L179-L388) inspired the Java hooks for publishing local apps and slowing system bar retries. The current system app selection comes from the headset inventory above.

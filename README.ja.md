@@ -162,3 +162,8 @@ Vector で無効化してからモジュールを削除し、OCMS と Library �
 adb shell "su -c '/data/adb/modules/zygisk_vector/cli modules disable dev.keixr.librarybackoff'"
 adb uninstall dev.keixr.librarybackoff
 ```
+
+## ライセンス
+
+Quest Library Backoff は [MIT ライセンス](LICENSE) で公開しています。Copyright (c) 2027 KeisXR.
+Prism などの第三者のプロジェクトには、それぞれのライセンスが適用されます。
