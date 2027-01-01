@@ -1,0 +1,6 @@
+<resources>
+    <string-array name="scope">
+        <item>com.oculus.panelapp.library</item>
+        <item>com.oculus.ocms</item>
+    </string-array>
+</resources>
